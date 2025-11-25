@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.env/
+.env
+.env.*
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Local logs
+*.log
+
+# Byte-compiled / cache
+*.pyc
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# JetBrains
+.idea/
+
+# VS Code
+.vscode/
+
+# System generated
+.DS_Store
+
+# Archives / compiled
+*.zip
+*.tar.gz
+
+# Other
+.env.local
+
